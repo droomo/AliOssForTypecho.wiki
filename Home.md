@@ -2,7 +2,7 @@ Welcome to the AliOssForTypecho wiki!
 
 插件使用说明：
 
- - 插件基于阿里云oss_php_sdk_20150819开发包开发，若以后SDK开发包更新导致插件不可用，可以获取新版本插件，如果我还用typecho还用阿里云就会更新。
+ - 插件基于阿里云oss_php_sdk_20150819开发包开发，若以后SDK开发包更新导致插件不可用，可以到<a href="www.droomo.top" target="_blank">我的博客</a>获取新版本插件，如果我还用typecho还用阿里云就会更新。
 
  - 阿里云OSS支持自定义域名到OSS获取文件，如果你的站点运行在阿里云ECS或ACE并十分清楚阿里云服务的内网互通规则，配置连接Bucket与获取文件使用不同的链接可以节省流量。如果你不清楚这些，那么就选择Bucket所在节点的外网地址。
 
